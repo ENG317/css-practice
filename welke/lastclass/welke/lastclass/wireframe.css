@@ -1,0 +1,51 @@
+img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.growing_img_container {
+
+  & .media_container {
+    width: 150px;
+    height: 150px;
+    float: left;
+    border-radius: 50%;
+    margin-right: 5px;
+    shape-outside: circle();
+
+    & .img {
+      border-radius: 50%;
+      object-fit: cover;
+    }
+  }
+}
+
+/* Tablet Size */
+@media (min-width: 600px) {
+  .growing_img_container {
+
+    & .media_container {
+      width: 320px;
+      height: 320px;
+    }
+  }
+}
+
+/*Large Desktop Size */
+@media (min-width: 980px) {
+  .growing_img_container {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+
+    & .media_container {
+      flex: 0 0.5 900px;
+
+      & .img {
+        border-radius: 0;
+      }
+    }
+  }
+}
