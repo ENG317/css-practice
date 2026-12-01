@@ -1,0 +1,49 @@
+/*General Image Rule*/
+img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/*Mobile First*/
+section {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 1rem;
+}
+
+.profile-card {
+  line-height: 1.6;
+}
+
+/* Image container */
+.image-container {
+  width: 150px;
+  height: 150px;
+  float: left;
+  shape-outside: circle();
+  border-radius: 50%;
+  margin: 0 1rem 1rem 0;
+}
+
+/* Component image */
+.image-container img {
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.content h2 {
+  margin-top: 0;
+}
+
+.content p {
+  margin-bottom: 1rem;
+}
+
+/* Tablet */
+@media (min-width: 600px) {
+  .image-container {
+    width: 320px;
+    height: 320px;
+  }
+}
