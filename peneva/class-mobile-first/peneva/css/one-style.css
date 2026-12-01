@@ -1,0 +1,27 @@
+/* General rule for all images */
+img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+
+.section {
+  padding: 1rem;
+  overflow: auto;
+}
+
+.img-container {
+  float: left;
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  shape-outside: circle();
+  margin-right: 1rem; 
+  margin-bottom: 0.5rem;
+}
+
+.img-container img {
+  border-radius: 50%;
+  object-fit: cover;
+}
