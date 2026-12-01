@@ -6,7 +6,12 @@
   </head>
   <body>
     <section>
-      <div>
+      <div class= "img">
         <img src="https://placehold.co/700x500" alt="Placeholder Image" />
       </div>
-    </section>
+
+      <div class= "text">
+      <h2> Class flexbox assignment to test knowledge" <h2>
+      <p>
+
+
