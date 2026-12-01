@@ -1,0 +1,8 @@
+header {
+  background-color: #7fe5ff; 
+}
+
+.card__container {
+  background-color: #7fa5ff;
+  max-width: 320px;
+}

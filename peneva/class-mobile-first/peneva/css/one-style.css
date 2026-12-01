@@ -1,0 +1,53 @@
+img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.section {
+  padding: 1rem;
+  overflow: auto;
+}
+
+.img-container {
+  float: left;
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  shape-outside: circle();
+  margin-right: 1rem; 
+  margin-bottom: 0.5rem;
+}
+
+.img-container img {
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+@media screen and (min-width: 600px) {
+  .img-container {
+    width: 320px;
+    height: 320px;
+  }
+  .text {
+    padding: 1.5rem;
+    font-size: 20px;
+    line-height: 1.4; 
+  }
+}
+@media screen and (min-width: 980px) {
+  .img-container {
+    width: 980px;
+    height: 980px;
+    border-radius: 0;
+    shape-outside: none;
+  }
+  .img-container img {
+    border-radius: 0;
+  }
+  .text {
+    padding: 2rem;
+    font-size: 25px;
+    line-height: 1.5; 
+  }
+}

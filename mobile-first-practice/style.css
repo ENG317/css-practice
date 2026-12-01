@@ -1,0 +1,57 @@
+/* General image rules */
+img {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+/* Mobile */
+.image-container {
+    float: left;
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    shape-outside: circle();
+    margin-right: 20px;
+}
+
+.image-container img {
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* Tablet */
+@media (min-width: 600px) {
+    .image-container {
+        width: 320px;
+        height: 320px;
+    }
+}
+
+/* Desktop */
+@media (min-width: 980px) {
+    section {
+        display: flex;
+        gap: 16px;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .image-container {
+        float: none;
+        flex: 0 0.5 900px;
+        width: auto;
+        height: auto;
+        border-radius: 0;
+        shape-outside: none;
+        margin-right: 0;
+    }
+
+    .image-container img {
+        border-radius: 0;
+    }
+
+    .text-container {
+        flex: 1;
+    }
+}
