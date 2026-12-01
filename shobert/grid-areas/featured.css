@@ -33,11 +33,25 @@ img {
 /* FA Grid */
 
 /* Define grid area keywords */
-.fa_top { grid-area: a1; }
-.fa_2   { grid-area: a2; }
-.fa_3   { grid-area: a3; }
-.fa_4   { grid-area: a4; }
-.fa_5   { grid-area: a5; }
+.fa_top {
+  grid-area: a1;
+}
+
+.fa_2 {
+  grid-area: a2;
+}
+
+.fa_3 {
+  grid-area: a3;
+}
+
+.fa_4 {
+  grid-area: a4;
+}
+
+.fa_5 {
+  grid-area: a5;
+}
 
 /* How could I create a grid on the featured_articles__container class? */
 .featured_articles__container {
