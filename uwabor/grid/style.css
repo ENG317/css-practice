@@ -41,16 +41,24 @@ header {
 
 .grid__testing_container {
   display: grid;
-  grid-template-columns: auto 1fr auto;
+  grid-template-columns: 10px repeat (12, 1fr) 10px;
 
   & > div {
-    border:chocolate solid 2px;
+    border: chocolate solid 2px;
     /* height: 50px; */
   }
 
   & .big_chocolate {
     /* grid-column: 1 / -1; */
     /* grid-row: 2 / 3; */
+
+    & > div {
+      border: chocolate solid 2px;
+    }
+
+    & /gi_fc {
+      grid-column: 2 / -2;
+    }
 
     background-color: chocolate;
     color: white;
